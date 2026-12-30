@@ -90,12 +90,34 @@ function tick(){
  const width=d?length*Math.min(1,p/d):0;bar.setAttribute('width',width);el('knob').setAttribute('cx',left+width);el('knob').setAttribute('visibility',d?'visible':'hidden')
 }
 setInterval(tick,50)
+function diagnostic(message){
+ if(location.hash!=='#debug')return
+ let note=document.getElementById('diagnostic')
+ if(!note){
+  note=document.createElement('div')
+  note.id='diagnostic'
+  note.style.cssText='position:fixed;inset:0;background:#390c2c;color:white;font:16px Arial;padding:12px;overflow:auto'
+  document.body.appendChild(note)
+ }
+ note.textContent=message
+}
 async function poll(){
+ const controller=new AbortController()
+ const timer=setTimeout(()=>controller.abort(),3000)
  try{
-  const r=await fetch('/state',{cache:'no-store',signal:AbortSignal.timeout(3000)})
-  if(r.ok) update(await r.json())
- }catch{}
- setTimeout(poll,650)
+  const r=await fetch('/state',{cache:'no-store',signal:controller.signal})
+  if(!r.ok)throw Error('HTTP '+r.status)
+  const data=await r.json()
+  update(data)
+  diagnostic(!data||!data.title?'Сервер доступен. Трек не получен. Проверьте start.cmd и плеер.':
+    Date.now()-data.at>6500?'Данные устарели. Проверьте соединение.':'Трек получен: '+data.title)
+ }catch(error){
+  console.warn('Sneep',error)
+  diagnostic('Ошибка виджета: '+error.message)
+ }finally{
+  clearTimeout(timer)
+  setTimeout(poll,650)
+ }
 }
 if(location.hash==='#demo'){
  let start=Date.now();function demo(){update({title:'После заката',artist:'Линия горизонта',playing:true,position:(83+(Date.now()-start)/1000)%218,duration:218,at:Date.now()})}
