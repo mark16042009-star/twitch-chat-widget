@@ -1,0 +1,117 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Sneep • Санкт-Петербург</title>
+<style>body{margin:0;overflow:hidden;background:transparent}svg{display:block;width:100vw;height:100vh}#extra{transition:opacity .32s}.blink{animation:pulse 2.8s ease-in-out infinite alternate}@keyframes pulse{to{opacity:.42}}</style>
+<body><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="448" height="156" viewBox="0 0 448 156" font-family="Arial,sans-serif" fill="#fff5e6">
+<defs>
+<clipPath id="card"><rect x="4" y="4" width="440" height="144" rx="18"/></clipPath>
+<clipPath id="scene"><path d="M0 0H151L119 150H0Z"/></clipPath>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f22c62"/><stop offset=".7" stop-color="#ff9875"/><stop offset="1" stop-color="#ffb57d"/></linearGradient>
+<linearGradient id="bg" x2=".95" y2=".3"><stop stop-color="#531333"/><stop offset="1" stop-color="#280e29"/></linearGradient>
+<pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#7b123d" opacity=".48"/></pattern>
+<path id="star" d="M0 -10Q1 -1 8 0 Q1 1 0 10 Q-1 1 -8 0 Q-1 -1 0 -10"/>
+<path id="leaf" d="M0 0H51V3L0 9Z M2 0V-4H50V0 M9 0V-4 M16 0V-4M23 0V-4M30 0V-4M37 0V-4M44 0V-4" stroke="#260d29" stroke-width="1.2"/>
+</defs>
+<rect x="1" y="1" width="446" height="154" rx="21" fill="#230a25"/>
+<g clip-path="url(#card)">
+<rect width="448" height="151" fill="url(#bg)"/>
+<path d="M0 0H448V45H0Z" fill="#ff8275"/>
+<path d="M150 0H229L214 45H135Z M234 0H245L230 45H219Z" fill="#ff9981"/>
+<path d="M349 0H448V45H327Z" fill="#fff4e5"/><path d="M354 0H448V45H332Z" fill="#ee1d57"/><path d="M365 0H448V45H343Z" fill="#310e2a"/>
+<path d="M0 0H167L135 150H0Z" fill="#ed1957"/><path d="M0 0H157L125 150H0Z"/>
+<g clip-path="url(#scene)">
+<rect width="155" height="150" fill="url(#sky)"/>
+<path d="M76 84L0 18V0ZM76 84L38 0H59ZM76 84L92 0H111ZM76 84L143 0H158V13ZM76 84L150 40V55ZM76 84L0 58V44Z" opacity=".14"/>
+<path d="M0 0H83L0 44Z" fill="url(#dots)"/>
+<circle cx="76" cy="77" r="34" fill="#fff0b5"/>
+<g fill="#c62950"><path d="M0 99V79H8V72H19V80H26V68H35V84H47V78H56V86H75V81H83V75H92V80H103V84H113V72H135V108Z"/>
+<path d="M21 90V65H24V56H26L28 50L30 56H32V65H36V90M98 85V68H101Q101 56 109 54V49H111V54Q120 56 120 68H123V85Z"/></g>
+<path fill="#611437" d="M0 104V88H15V85H22V95H32V82H36V65H39V55H41L44 25L47 55H49V65H52V82H55V90H60V96H82V92H93V86H103V77H122V89H133V105Z"/>
+<path d="M44 31V18M41 21H47M39 69H49M40 74H48" stroke="#611437" stroke-width="1.6"/>
+<path d="M103 76Q103 65 111 64V60H113V64Q121 65 121 76Z" fill="#611437"/>
+<path d="M41 60H47M42 71V74M107 80V85M112 80V85M117 80V85" stroke="#ffa270" stroke-width="2"/>
+<path d="M0 102H140V151H0Z" fill="#dd2454"/>
+<path d="M0 117H24L19 121H0ZM41 110H98L81 113H52ZM53 117H87L80 120H59ZM56 125H82L71 128H57ZM61 134H77L68 136Z" fill="#ff866c"/>
+<path d="M0 129H33L40 133H13L53 142H101L110 135H93L108 131H136V152H0Z" fill="#7f133d"/>
+<g fill="#260d29"><path d="M0 97H38V112H26V104H0ZM101 97H137V104H113V112H101Z"/>
+<use xlink:href="#leaf" transform="translate(30 99) rotate(-53)"/><use xlink:href="#leaf" transform="translate(110 99) scale(-1 1) rotate(-53)"/></g>
+<path d="M15 99V82M12 86H18M124 99V82M121 86H127" stroke="#260d29" stroke-width="2"/>
+<circle cx="15" cy="82" r="2"/><circle cx="124" cy="82" r="2"/>
+<use xlink:href="#star" x="85" y="26" class="blink"/><use xlink:href="#star" transform="translate(98 34) scale(.43)"/><use xlink:href="#star" transform="translate(21 46) scale(.6)"/>
+</g>
+<g fill="#340c29" font-size="17" font-weight="bold" font-style="italic" stroke-linejoin="round"><text x="169" y="32" stroke="#fff4e5" stroke-width="3">Санкт-Петербург</text><text x="169" y="32">Санкт-Петербург</text></g>
+<text id="clock" x="395" y="33" font-weight="bold" font-size="23" text-anchor="middle">––:––</text>
+<g transform="translate(153 55)" stroke-linecap="round" stroke-linejoin="round">
+<g id="sun" display="none" stroke="#ffb46f" stroke-width="3"><circle cx="25" cy="23" r="12" fill="#ffb46f"/><path d="M25 2V5M25 41V44M4 23H7M43 23H46M10 8L12 10M38 36L40 38M10 38L12 36M38 10L40 8"/></g>
+<path id="moon" display="none" fill="#ffbb78" d="M33 5A18 18 0 1 0 44 31A17 17 0 0 1 33 5Z"/>
+<path id="cloud" d="M11 33A9 9 0 0 1 12 15A13 13 0 0 1 37 17A8 8 0 0 1 38 33Z" stroke="#40112f" stroke-width="2"/>
+<path id="rain" display="none" d="M14 37L10 44M25 37L21 44M36 37L32 44" stroke="#ff817c" stroke-width="3"/>
+<path id="fog" display="none" d="M8 38H38M14 44H44" stroke="#ff9388" stroke-width="3"/>
+<g id="snow" display="none"><use xlink:href="#star" transform="translate(12 41) scale(.5)"/><use xlink:href="#star" transform="translate(25 42) scale(.6)"/><use xlink:href="#star" transform="translate(38 41) scale(.5)"/></g>
+<path id="storm" display="none" d="M24 24H34L26 34H33L17 48L21 38H15Z" fill="#ffb46f" stroke="#40112f" stroke-width="1.5"/>
+</g>
+<text id="temp" x="247" y="92" text-anchor="middle" font-weight="bold" font-size="38">—°</text>
+<text id="weather" x="298" y="74" font-size="16" font-weight="bold">Загрузка…</text>
+<text id="feel" x="298" y="95" font-size="14" fill="#ffb09d"></text>
+<path d="M151 107H429" stroke="#ff998d" stroke-opacity=".35"/>
+<text id="extra" x="151" y="132" font-size="13" font-weight="bold"></text>
+<a xlink:href="https://open-meteo.com/" target="_blank"><text x="431" y="132" text-anchor="end" font-size="10" fill="#dca9ba">Open-Meteo</text></a>
+</g>
+<rect x="4" y="4" width="440" height="144" rx="18" stroke="#fff5e6" stroke-width="3" fill="none"/>
+</svg>
+<script>
+const url='https://api.open-meteo.com/v1/forecast?latitude=59.939&longitude=30.315&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,is_day&daily=sunrise,sunset,temperature_2m_max,temperature_2m_min&timezone=Europe%2FMoscow&wind_speed_unit=ms&forecast_days=2'
+const $=id=>document.getElementById(id)
+const zone='Europe/Moscow'
+const time=new Intl.DateTimeFormat('ru-RU',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
+const date=new Intl.DateTimeFormat('ru-RU',{timeZone:zone,weekday:'long',day:'numeric',month:'long'})
+function clock(){ $('clock').textContent=time.format(new Date()) }
+clock();setInterval(clock,1000)
+let lines=[],index=0,snapshot,offline=false
+function cycle(){
+ const today=date.format(new Date())
+ const items=[...lines,today[0].toUpperCase()+today.slice(1)]
+ $('extra').textContent=items[index++%items.length]
+}
+function deg(t){let n=Math.round(t);return (n>0?'+':n<0?'−':'')+Math.abs(n)+'°'}
+function draw(data,old=false){
+ const c=data.current,d=data.daily,k=c.weather_code
+ if(![c.temperature_2m,c.apparent_temperature,k,c.relative_humidity_2m,c.wind_speed_10m].every(Number.isFinite))throw Error('Missing data')
+ const rise=d.sunrise[0].slice(11),set=d.sunset[0].slice(11)
+ const minutes=(Date.parse(d.sunset[0]+'+03:00')-Date.parse(d.sunrise[0]+'+03:00'))/60000
+ const snow=(k>=71&&k<=77)||k===85||k===86
+ const fog=k===45||k===48,storm=k>=95
+ const rain=k>=51&&k<=82&&!snow
+ const label=k===0?'Ясно':k===1?'Малооблачно':k===2?'Облачно':k===3?'Пасмурно':fog?'Туман':storm?'Гроза':snow?(k===75||k===86?'Сильный снег':'Снег'):k<=55?'Морось':k===56||k===57?'Изморось':k===66||k===67?'Ледяной дождь':k>=80?'Ливень':k===65?'Сильный дождь':'Дождь'
+ for(const [id,v] of Object.entries({cloud:k>=2,sun:k<3&&c.is_day,moon:k<3&&!c.is_day,rain,snow,fog,storm}))$(id).setAttribute('display',v?'inline':'none')
+ $('temp').textContent=deg(c.temperature_2m)
+ $('temp').setAttribute('font-size',Math.abs(Math.round(c.temperature_2m))>=10?31:38)
+ $('weather').textContent=label
+ $('weather').setAttribute('font-size',label.length>=14?14:16)
+ $('feel').textContent=old?'Данные на '+c.time.slice(11):'Ощущается '+deg(c.apparent_temperature)
+ lines=['Ветер '+c.wind_speed_10m.toFixed(1).replace('.',',')+' м/с • Влажность '+c.relative_humidity_2m+'%',
+ 'Восход '+rise+'   •   Закат '+set,
+ 'Световой день '+Math.floor(minutes/60)+' ч '+minutes%60+' мин',
+ 'За день от '+deg(d.temperature_2m_min[0])+' до '+deg(d.temperature_2m_max[0])]
+ index=0;cycle()
+}
+function disconnected(){
+ offline=true
+ if(snapshot&&Date.now()-snapshot.at<3600000){draw(snapshot.data,true);return}
+ for(const id of ['cloud','moon','sun','snow','rain','storm','fog'])$(id).setAttribute('display','none')
+ $('temp').textContent='—°';$('weather').textContent='Нет данных';$('feel').textContent='Повтор через 1 мин'
+ lines=[];cycle()
+}
+async function load(){
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000)
+ try{
+ const res=await fetch(url,{signal:controller.signal,cache:'no-store',credentials:'omit'})
+ if(!res.ok)throw Error(res.status)
+ const data=await res.json()
+ draw(data);offline=false;snapshot={at:Date.now(),data}
+ try{localStorage.setItem('sneep.spb.1',JSON.stringify(snapshot))}catch{}
+ }catch(e){console.warn(e);disconnected()}
+ finally{clearTimeout(timer);setTimeout(load,offline?60000:600000)}
+}
+try{snapshot=JSON.parse(localStorage.getItem('sneep.spb.1'));if(snapshot&&Date.now()-snapshot.at<3600000)draw(snapshot.data,true)}catch{snapshot=null}
+setInterval(()=>{$('extra').style.opacity=0;setTimeout(()=>{cycle();$('extra').style.opacity=1},330)},6500)
+load()
+</script></body></html>
