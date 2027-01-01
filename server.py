@@ -8,7 +8,9 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.headers.get('Host')!='127.0.0.1:17896':
             return self.send_error(403)
-        if self.path=='/':
+        if self.path.split('?',1)[0] in ('/weather','/weather/'):
+            body,kind=Path(__file__).with_name('weather.html').read_bytes(),'text/html; charset=utf-8'
+        elif self.path=='/':
             body,kind=page,'text/html'
         elif self.path=='/state':
             body,kind=(state if time.monotonic()-stamp<7 else b'null'),'application/json'
